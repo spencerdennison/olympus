@@ -14,18 +14,6 @@ Configuration for my workstations.
 
 ## Installation
 
-Update and upgrade pacman package repository
-
-```bash
-sudo pacman -Syu
-```
-
-Install Ansible and Git
-
-```bash
-sudo pacman -S ansible git
-```
-
 Clone repository
 
 ```bash
@@ -36,6 +24,18 @@ Change directory to olympus
 
 ```bash
 cd olympus
+```
+
+Update and upgrade pacman package repository
+
+```bash
+./scripts/update_pkgs.sh
+```
+
+Install Ansible and Git
+
+```bash
+sudo pacman -S ansible git
 ```
 
 Run Ansible playbooks
