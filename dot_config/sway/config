@@ -16,7 +16,7 @@ set $screenshot grim -g "$(slurp)" - | swappy -f -
 # output configuration
 
 # ares
-output eDP-1 resolution 1920x1080 position 1920 0 bg ~/wallpapers/frank-frazetta-ocean.jpg fill
+output DP-1 resolution 1920x1080 position 1920 0 bg ~/wallpapers/frank-frazetta-ocean.jpg fill
 
 # hermes
 output eDP-1 resolution 1920x1080 position 1920 0 bg ~/wallpapers/frank-frazetta-ocean.jpg fill
