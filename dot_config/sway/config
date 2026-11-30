@@ -16,11 +16,20 @@ set $screenshot grim -g "$(slurp)" - | swappy -f -
 # output configuration
 
 # ares
-output DP-1 resolution 1920x1080 position 1920 0 bg ~/wallpapers/frank-frazetta-ocean.jpg fill
+output DP-1 {
+    resolution 3840x2160 
+    position 3840 0 
+    scale 1.5 
+    adaptive_sync on 
+    render_bit_depth 10 
+    hdr on
+}
 
 # hermes
-output eDP-1 resolution 1920x1080 position 1920 0 bg ~/wallpapers/frank-frazetta-ocean.jpg fill
-
+output eDP-1 {
+    resolution 1920x1080 
+    position 1920 0
+}
 # input configuration
 input type:pointer {
     pointer_accel -0.8
