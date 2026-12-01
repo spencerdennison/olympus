@@ -20,7 +20,6 @@ output DP-1 {
     resolution 3840x2160 
     position 3840 0 
     scale 1.5 
-    adaptive_sync on 
     render_bit_depth 10 
     hdr on
 }
