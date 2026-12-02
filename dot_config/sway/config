@@ -10,7 +10,7 @@ set $browser brave
 set $terminal foot
 set $utility discord
 set $game steam
-set $launcher tofi-run | xargs swaymsg exec --
+set $launcher tofi-drun | xargs swaymsg exec --
 set $screenshot grim -g "$(slurp)" - | swappy -f -
 
 # output configuration
