@@ -8,6 +8,7 @@ set $right l
 
 set $browser brave
 set $terminal foot
+set $music feishin 
 set $utility discord
 set $game steam
 set $launcher tofi-drun | xargs swaymsg exec --
@@ -49,6 +50,7 @@ input type:keyboard {
 # key bindings
 bindsym $mod+t exec $terminal
 bindsym $mod+b exec $browser
+bindsym $mod+m exec $music
 bindsym $mod+u exec $utility
 bindsym $mod+g exec $game
 bindsym $mod+Space exec $launcher
@@ -89,8 +91,9 @@ bindsym $mod+Shift+5 move container to workspace number 5
 
 assign [app_id="foot"] workspace number 1
 assign [app_id="brave-browser"] workspace number 2
-assign [app_id="discord"] workspace number 3
-assign [class="steam"] workspace number 4
+assign [app_id="feishin"] workspace number 3
+assign [app_id="discord"] workspace number 4
+assign [class="steam"] workspace number 5
 
 mode "resize" {
     bindsym $left resize shrink width 10px
