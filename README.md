@@ -26,16 +26,10 @@ Change directory to olympus
 cd olympus
 ```
 
-Update and upgrade pacman package repository
+Install prerequisites
 
 ```bash
-./scripts/update_pkgs.sh
-```
-
-Install Ansible and Git
-
-```bash
-sudo pacman -S ansible git
+./scripts/prerequisites.sh
 ```
 
 Run Ansible playbooks
@@ -49,16 +43,18 @@ Run Ansible playbooks
 Generate SSH keys
 
 ```bash
-ssh-keygen -t ed25519 -f ~/.ssh/key
+./scripts/ssh-gen.sh
 ```
 
-Add hermes to Tailscale network
+Copy SSH key to zeus
 
 ```bash
-sudo tailscale up
+./scripts/ssh-copy.sh
 ```
 
-Reboot workstation
+- Add Git key to GitHub after web browser is installed
+
+Reboot system
 
 ```bash
 sudo reboot
