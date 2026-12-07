@@ -8,3 +8,12 @@
       - vulkan-radeon
     state: present
     update_cache: true
+
+- name: increase vm.max_map_count
+  ansible.builtin.copy:
+    dest: '/etc/sysctl.d/80-gamecompatibility.conf'
+    content: 'vm.max_map_count = 2147483642'
+    owner: 'root'
+    group: 'root'
+    mode: '0644'
+  notify: apply sysctl
