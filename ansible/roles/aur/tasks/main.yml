@@ -1,6 +1,6 @@
 - name: configure passwordless pacman
   ansible.builtin.copy:
-    content: "admin ALL=(ALL) NOPASSWD: /usr/bin/pacman\n"
+    content: 'admin ALL=(ALL) NOPASSWD: /usr/bin/pacman\n'
     dest: /etc/sudoers.d/admin
     mode: '0440'
     owner: root

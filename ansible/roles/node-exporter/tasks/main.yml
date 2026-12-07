@@ -5,11 +5,11 @@
     ports:
       - '9100:9100'
     command:
-      - '--path.rootfs=/host'
-      - '--collector.cpu.info'
+      - --path.rootfs=/host
+      - --collector.cpu.info
     volumes:
-      - '/:/host:ro,rslave'
+      - /:/host:ro,rslave
     networks:
       - name: '{{ network }}'
-    restart_policy: 'unless-stopped'
+    restart_policy: always
     state: started
