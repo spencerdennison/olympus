@@ -6,6 +6,7 @@
     - vars/all.yml
 
   roles:
+    - common
     - network
     - aur
     - packages
