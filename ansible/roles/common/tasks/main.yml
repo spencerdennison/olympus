@@ -1,0 +1,7 @@
+- name: create projects dir
+  ansible.builtin.file:
+    path: '$HOME/projects'
+    owner: admin
+    group: admin
+    mode: '0755'
+    state: directory
